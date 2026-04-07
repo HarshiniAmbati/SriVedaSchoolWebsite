@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+
+
+    
+<title> Sri Veda High School</title>
+
+    <style>
+
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+        background: linear-gradient(to right, #eef3f9, #ffffff);
+    }
+
+    /* HEADER */
+    header {
+        background: #002147;
+        color: white;
+        text-align: center;
+        padding: 20px;
+    }
+
+    header h1 {
+        letter-spacing: 2px;
+    }
+
+    /* NAV */
+    nav {
+        background: #001a3a;
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    nav a {
+        color: white;
+        padding: 12px 18px;
+        text-decoration: none;
+        transition: 0.3s;
+    }
+
+    nav a:hover {
+        background: #ffcc00;
+        color: black;
+    }
+
+    /* HERO */
+    .hero {
+        height: 40vh;
+        background: url('images/image.png') no-repeat center/cover;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+    }
+
+    .hero::after {
+        content: "";
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        background: rgba(0,0,0,0.5);
+    }
+
+    .hero h2 {
+        position: relative;
+        color: white;
+        font-size: 36px;
+        z-index: 2;
+    }
+
+    /* SECTION */
+    .academics {
+        padding: 70px 20px;
+        text-align: center;
+    }
+
+    .title {
+        font-size: 36px;
+        color: #002147;
+    }
+
+    .subtitle {
+        color: #666;
+        margin-bottom: 40px;
+    }
+
+    /* GRID */
+    .acad-grid {
+        max-width: 1200px;
+        margin: auto;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 30px;
+    }
+
+    /* CARD */
+    .acad-card {
+        background: white;
+        padding: 30px;
+        border-radius: 15px;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+        transition: 0.3s;
+        position: relative;
+    }
+
+    .acad-card::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        height: 5px;
+        width: 100%;
+        background: linear-gradient(to right, #ffcc00, #ffaa00);
+        border-radius: 15px 15px 0 0;
+    }
+
+    .acad-card h3 {
+        color: #002147;
+        margin-bottom: 10px;
+    }
+
+    .acad-card p {
+        color: #444;
+        font-size: 15px;
+    }
+
+    .acad-card:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 18px 40px rgba(0,0,0,0.15);
+    }
+
+    /* HIGHLIGHT CARD */
+    .highlight {
+        background: linear-gradient(to right, #002147, #003366);
+        color: white;
+    }
+
+    .highlight h3,
+    .highlight p {
+        color: white;
+    }
+
+    /* FOOTER */
+    footer {
+        background: #002147;
+        color: white;
+        text-align: center;
+        padding: 15px;
+        margin-top: 40px;
+    }
+
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>SRI VEDA HIGH SCHOOL</h1>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="academics.html">Academics</a>
+    <a href="admissions.html">Admissions</a>
+    <a href="contact.html">Contact</a>
+    <a href="awards.html">Awards</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+    <h2>Academics</h2>
+</section>
+
+<!-- ACADEMICS SECTION -->
+<section class="academics">
+
+    <h2 class="title">Our Academic Structure</h2>
+    <p class="subtitle">Building strong foundations for a successful future</p>
+
+    <div class="acad-grid">
+
+        <div class="acad-card">
+            <h3>📘 Pre-Primary</h3>
+            <p>Play school and pre-play school with activity-based learning and creativity.</p>
+        </div>
+
+        <div class="acad-card">
+            <h3>📗 Primary (1st – 5th)</h3>
+            <p>Strong foundation in Math, English, and Science through interactive teaching.</p>
+        </div>
+
+        <div class="acad-card">
+            <h3>📙 High School (6th – 10th)</h3>
+            <p>Focused subject knowledge, exam preparation, and critical thinking skills.</p>
+        </div>
+
+        <div class="acad-card highlight">
+            <h3>🎓 IIT Foundation Program</h3>
+            <p>Specialized training for analytical thinking and competitive exams.</p>
+        </div>
+
+        <div class="acad-card">
+            <h3>📖 Teaching Methodology</h3>
+            <p>Concept-based teaching with individual attention and modern techniques.</p>
+        </div>
+
+        <div class="acad-card">
+            <h3>🏫 Co-Curricular Activities</h3>
+            <p>Encouraging creativity through sports, arts, cultural programs, and competitions.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 Sri Veda High School</p>
+</footer>
+
+</body>
+</html>

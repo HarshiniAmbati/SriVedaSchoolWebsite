@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sri Veda High School</title>
+
+    <!-- Link CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Sri Veda High School</h1>
+</header>
+
+<nav class="navbar">
+    <div class="nav-container">
+
+        <div class="logo"><images>
+        <logo class="jpg"></logo></div>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="academics.html">Academics</a></li>
+            <li><a href="admissions.html">Admissions</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="awards.html">Awards</a></li>
+        </ul>
+
+    </div>
+</nav>
+
+
+<!-- HERO SECTION -->
+<section class="hero">
+
+    <!-- BACKGROUND SLIDER -->
+    <div class="slider">
+        <div class="slide active" style="background-image: url('images/image.png');"></div>
+        <div class="slide" style="background-image: url('images/admission.jpg');"></div>
+        <div class="slide" style="background-image: url('images/image2.jpg');"></div>
+    </div>
+
+    <!-- TEXT CONTENT -->
+    <div class="hero-content">
+        <h1>Welcome to Sri Veda High School</h1>
+        <p>Quality Education from Nursery to 10th Standard</p>
+    </div>
+
+</section>
+
+<section class="section">
+    <h2>About Our School</h2>
+
+    <p class="highlight">
+        Recognised by Government of Andhra Pradesh  
+        (Recognition No: 3949/B3/2014)
+    </p>
+
+    <p>
+        Sri Veda High School is committed to delivering excellence in education with a 
+        perfect blend of academic rigor, moral values, and holistic development.
+         From foundational learning to advanced academic training, we nurture young
+          minds to become confident, responsible, and future-ready individuals.
+    </p>
+
+    <p>
+        With experienced faculty, modern teaching methodologies, and a student-centric 
+        approach, we ensure every child achieves their highest potential in both academics 
+        and life skills.
+    </p>
+</section>
+
+<section class="achievements">
+
+    <h2>Our Achievements</h2>
+    <p class="achievements-sub">
+        Celebrating excellence, dedication, and success over the years
+    </p>
+
+    <div class="achievements-container">
+
+        <div class="ach-card">
+            <img src="images/image4.jpg">
+            <p>Academic Excellence</p>
+        </div>
+
+        <div class="ach-card">
+            <img src="images/image6.jpg">
+            <p>Best School Award</p>
+        </div>
+
+        <div class="ach-card">
+            <img src="images/image5.jpg">
+            <p>Best Director Award</p>
+        </div>
+
+        <div class="ach-card">
+            <img src="images/image9.jpg">
+            <p>Academic Excellence of 2025 Year</p>
+        </div>
+
+        <div class="ach-card">
+            <img src="images/image10.jpg">
+            <p>Director receiving Guru Brahma Award</p>
+        </div>
+
+        <div class="ach-card">
+            <img src="images/image7.jpg">
+            <p>Principal receiving Best School Award</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+    <!-- NEW ADDITIONS -->
+
+
+    
+
+       
+
+    </div>
+
+</section>
+
+<!-- HIGHLIGHTS -->
+<section class="section">
+    <h2>Our Highlights</h2>
+
+    <div class="card-container">
+
+        <div class="card">
+            <h3>IIT Training</h3>
+            <p>Special coaching for IIT foundation.</p>
+        </div>
+
+        <div class="card">
+            <h3>Expert Faculty</h3>
+            <p>Experienced teachers guiding students.</p>
+        </div>
+
+        <div class="card">
+            <h3>Play School</h3>
+            <p>Modern pre-play and play school.</p>
+        </div>
+
+        <div class="card">
+            <h3>No Bag Concept</h3>
+            <p>Stress-free learning introduced this year.</p>
+        </div>
+
+    </div>
+</section>
+
+
+
+<!-- BRANCHES -->
+<section class="section">
+    <h2>Our Branches</h2>
+    <p><strong>Main:</strong> Bavanagar Colony, Ponnur</p>
+    <p><strong>Branch:</strong> Kattemdpudi X Road</p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 Sri Veda High School</p>
+</footer>
+
+<!-- SLIDER SCRIPT -->
+<script>
+    let slides = document.querySelectorAll(".slide");
+    let index = 0;
+
+    function changeSlide() {
+        slides.forEach(slide => slide.classList.remove("active"));
+
+        index++;
+        if (index >= slides.length) index = 0;
+
+        slides[index].classList.add("active");
+    }
+
+    setInterval(changeSlide, 4000);
+</script>
+
+</body>
+</html>
